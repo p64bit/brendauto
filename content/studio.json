@@ -1,0 +1,581 @@
+{
+  "sound": {
+    "volume": 0.44,
+    "music": 0.5,
+    "ambience": 0.42,
+    "process": 0.85,
+    "transitions": 0.55,
+    "ui": 0.45,
+    "follow": 1,
+    "stubs": "auto",
+    "askOnPreloader": true,
+    "synth": false,
+    "mode": "auto",
+    "ambient": "ambient",
+    "levels": {
+      "ambient": 0
+    }
+  },
+  "credits": "3D-фильм иллюстрирует процесс ухода. Фото филиала собраны в галерее. 3D-модель: «AC Maserati Quattroporte [FREE]», David & 3D, Sketchfab Standard License. Музыка: Bathed in the Light, Kevin MacLeod (incompetech.com), CC BY 4.0.",
+  "film": {
+    "mode": "frames",
+    "frames": {
+      "base": "assets/film"
+    },
+    "chapters": {
+      "interior": {
+        "num": "02",
+        "short": "Интерьер",
+        "title": "Уход за салоном",
+        "text": "Показываем, как очищают коврики, сиденья и декоративные поверхности салона."
+      }
+    },
+    "rewind": {
+      "kicker": "До обработки",
+      "title": "Перед мойкой",
+      "text": "Сначала оцениваем состояние кузова и подбираем уход."
+    },
+    "stages": [
+      {
+        "id": "wash",
+        "num": "01",
+        "short": "Мойка",
+        "title": "Мойка кузова",
+        "text": "В фильме показываем очистку кузова как подготовку к дальнейшему уходу."
+      },
+      {
+        "id": "polish",
+        "num": "03",
+        "short": "Полировка",
+        "title": "Полировка кузова",
+        "text": "После мойки мастер оценивает лак и подбирает способ обработки для конкретной детали или всего кузова."
+      },
+      {
+        "id": "protect",
+        "num": "04",
+        "short": "Защита",
+        "title": "Защита кузова",
+        "text": "Полимерное покрытие, керамический состав или плёнку подбирают по состоянию автомобиля и вашим пожеланиям."
+      }
+    ],
+    "final": {
+      "kicker": "После обработки",
+      "titleLines": [
+        "Готово",
+        "к дороге"
+      ],
+      "accentLine": -1,
+      "short": "Результат",
+      "text": "Выберите работы для вашего автомобиля и уточните время визита в Brendauto.",
+      "ctaPrimary": "Контакты студии",
+      "ctaSecondary": "Рассчитать услуги",
+      "ctaSecondaryHref": "#calc"
+    }
+  },
+  "theme": {
+    "bg": "#131512",
+    "text": "#f4f5ee",
+    "muted": "#c3c7b9",
+    "accent": "#dcde9a",
+    "accentCool": "#ebedb0",
+    "paint": "#6B0A16",
+    "paintMetalness": 0.55,
+    "paintRoughness": 0.32
+  },
+  "demo": false,
+  "brand": {
+    "name": "Brendauto",
+    "descriptor": "детейлинг и оклейка",
+    "city": "Москва",
+    "logo": "assets/studio/logo.webp",
+    "entryTagline": "Москва, Тушино"
+  },
+  "contacts": {
+    "address": "Москва, Строительный проезд, 7А, корп. 39",
+    "phone": "+7 (916) 808-40-08",
+    "phoneHref": "tel:+79168084008",
+    "hours": "Ежедневно, 10:00-21:00",
+    "geo": {
+      "lat": 55.8385,
+      "lon": 37.431267
+    },
+    "yandexOrgId": "90759806296",
+    "orgUrl": "https://yandex.ru/maps/org/90759806296/",
+    "mapsUrl": "https://yandex.ru/maps/?mode=routes&rtext=~55.8385%2C37.431267&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D90759806296&rtt=auto",
+    "telegramDirect": "https://t.me/Brendauto",
+    "whatsapp": "",
+    "neighborhood": "в Южном Тушине",
+    "howTo": "Постройте маршрут до метки студии в корпусе 39. На карточке Яндекса указана парковка.",
+    "mapPreview": {
+      "image": "assets/studio/location-yandex.png",
+      "lat": 55.8385,
+      "lon": 37.431267,
+      "orgId": "90759806296",
+      "source": "https://static-maps.yandex.ru/1.x/?lang=ru_RU&ll=37.431267%2C55.8385&z=16&size=650%2C420&l=map&pt=37.431267%2C55.8385%2Cpm2rdm"
+    }
+  },
+  "seo": {
+    "title": "Brendauto | Детейлинг и оклейка авто в Тушино",
+    "description": "Brendauto в Южном Тушине: оклейка кузова, защита фар, полировка, химчистка и сигнализация. Соберите заявку и уточните стоимость в Telegram."
+  },
+  "hero": {
+    "eyebrow": "Москва, Южное Тушино",
+    "titleLines": [
+      "Brendauto"
+    ],
+    "accentLine": -1,
+    "subtitle": "Защитная плёнка, оклейка кузова и детейлинг. Строительный проезд, 7А, корп. 39.",
+    "ctaPrimary": "Услуги и цены",
+    "ctaSecondary": "Смотреть фильм",
+    "trust": [
+      {
+        "value": "5,0",
+        "label": "на Яндекс Картах"
+      },
+      {
+        "value": "10:00-21:00",
+        "label": "ежедневно"
+      }
+    ]
+  },
+  "sections": {
+    "works": true,
+    "reviews": true,
+    "map": true,
+    "faq": true,
+    "why": false,
+    "steps": false,
+    "calc": true,
+    "booking": false,
+    "cookies": false,
+    "compare": true,
+    "programs": false
+  },
+  "nav": [
+    {
+      "href": "#calc",
+      "label": "Услуги и цены"
+    },
+    {
+      "href": "#works",
+      "label": "Фотографии"
+    },
+    {
+      "href": "#contacts",
+      "label": "Контакты"
+    }
+  ],
+  "site": {
+    "url": "https://p64bit.github.io/brendauto/",
+    "ogImage": "assets/og.jpg"
+  },
+  "prices": {
+    "url": "https://yandex.com/maps/org/brendauto/90759806296/prices/",
+    "note": "Цены «от» взяты из карточки студии. Окончательную сумму и объём работ подтвердит мастер.",
+    "groups": [
+      {
+        "title": "Защита и плёнка",
+        "items": [
+          {
+            "name": "Антигравийная оклейка кузова",
+            "family": "car",
+            "price": 0,
+            "fromPrice": false,
+            "quoteOnly": true,
+            "desc": "Защита лакокрасочного покрытия полиуретановой плёнкой. Цена зависит от объёма.",
+            "sourceTitle": "Защита кузова полиуретановой плёнкой",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Защита передней части",
+            "family": "car",
+            "price": 0,
+            "fromPrice": false,
+            "quoteOnly": true,
+            "desc": "Студия указывает работу в разделе акций. Актуальную цену и состав уточните в чате.",
+            "sourceTitle": "Защита передней части автомобиля",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Оклейка цветным винилом",
+            "family": "car",
+            "price": 0,
+            "fromPrice": false,
+            "quoteOnly": true,
+            "desc": "Изменение цвета и фактуры кузова.",
+            "sourceTitle": "Оклейка авто пленками цветными плёнками в мат, глянец, камуфляж, под карбон",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Винилография",
+            "family": "car",
+            "price": 0,
+            "fromPrice": false,
+            "quoteOnly": true,
+            "desc": "Печать и нанесение рисунка на плёнке.",
+            "sourceTitle": "Винилография - печать картинок на плёнке с нанесением на кузов автомобиля",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Тонировка стёкол",
+            "family": "car",
+            "price": 0,
+            "fromPrice": false,
+            "quoteOnly": true,
+            "desc": "Согласуйте плёнку и перечень стёкол со студией.",
+            "sourceTitle": "Тонировка стёкол",
+            "sourceUrl": "https://brendauto.clients.site/"
+          }
+        ]
+      },
+      {
+        "title": "Полировка и оптика",
+        "items": [
+          {
+            "name": "Полировка кузова",
+            "family": "car",
+            "price": 0,
+            "fromPrice": false,
+            "quoteOnly": true,
+            "desc": "Студия определит объём полировки после осмотра покрытия.",
+            "sourceTitle": "Полировка кузова; Полировка автомобиля",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Керамическое покрытие кузова",
+            "family": "car",
+            "price": 20000,
+            "fromPrice": true,
+            "quoteOnly": false,
+            "desc": "Нанесение керамического состава.",
+            "sourceTitle": "Керамическое покрытие кузова",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Восстановление фар",
+            "family": "car",
+            "price": 5000,
+            "fromPrice": true,
+            "quoteOnly": false,
+            "desc": "Шлифовка и полировка рассеивателя.",
+            "sourceTitle": "Восстановление фар: шлифовка, полировка",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Защита фар плёнкой",
+            "family": "car",
+            "price": 5000,
+            "fromPrice": true,
+            "quoteOnly": false,
+            "desc": "Полиуретановая плёнка на фары.",
+            "sourceTitle": "Восстановление фар: оклейка полиуретановой плёнкой",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          }
+        ]
+      },
+      {
+        "title": "Салон и подготовка",
+        "items": [
+          {
+            "name": "Химчистка салона",
+            "family": "car",
+            "price": 25000,
+            "fromPrice": true,
+            "quoteOnly": false,
+            "desc": "Цена зависит от салона и его состояния.",
+            "sourceTitle": "Химчистка салона автомобиля",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Реставрация руля",
+            "family": "car",
+            "price": 7000,
+            "fromPrice": true,
+            "quoteOnly": false,
+            "desc": "Восстановление покрытия обода руля.",
+            "sourceTitle": "Реставрация руля",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Предпродажная подготовка",
+            "family": "car",
+            "price": 20000,
+            "fromPrice": true,
+            "quoteOnly": false,
+            "desc": "Список нужных работ студия согласует с владельцем.",
+            "sourceTitle": "Предпродажная подготовка автомобиля",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          }
+        ]
+      },
+      {
+        "title": "Дополнительные работы",
+        "items": [
+          {
+            "name": "Автосигнализация",
+            "family": "car",
+            "price": 30000,
+            "fromPrice": true,
+            "quoteOnly": false,
+            "desc": "Подбор и установка системы.",
+            "sourceTitle": "Установка автосигнализации",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Установка мультимедиа",
+            "family": "car",
+            "price": 5000,
+            "fromPrice": true,
+            "quoteOnly": false,
+            "desc": "Монтаж мультимедийной системы.",
+            "sourceTitle": "Установка мультимедиа в автомобиль",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Шумоизоляция",
+            "family": "car",
+            "price": 5000,
+            "fromPrice": true,
+            "quoteOnly": false,
+            "desc": "Объём работ согласовывается в студии.",
+            "sourceTitle": "Шумоизоляция автомобиля",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Окраска суппортов",
+            "family": "car",
+            "price": 4000,
+            "fromPrice": true,
+            "quoteOnly": false,
+            "desc": "Цвет и состояние деталей согласовываются в студии.",
+            "sourceTitle": "Окрас тормозных суппортов",
+            "sourceUrl": "https://yandex.com/maps/org/brendauto/90759806296/prices/"
+          },
+          {
+            "name": "Удаление вмятин",
+            "family": "car",
+            "price": 0,
+            "fromPrice": false,
+            "quoteOnly": true,
+            "desc": "Возможность и способ работы уточнит мастер.",
+            "sourceTitle": "Удаление вмятин",
+            "sourceUrl": "https://t.me/Brendauto"
+          }
+        ]
+      }
+    ]
+  },
+  "works": {
+    "title": "Работы и студия",
+    "text": "Фото автомобилей и рабочего бокса из галереи Brendauto.",
+    "url": "https://yandex.com/maps/org/brendauto/90759806296/gallery/",
+    "photos": [
+      {
+        "src": "assets/studio/coupe.webp",
+        "thumb": "assets/studio/coupe-sm.webp",
+        "caption": "Купе с переливающейся плёнкой",
+        "alt": "Купе с переливающейся плёнкой",
+        "category": "Кузов",
+        "width": 1280,
+        "height": 960,
+        "credit": "Галерея Brendauto в Яндекс Бизнесе",
+        "sourceUrl": "https://avatars.mds.yandex.net/get-altay/6203011/2a00000180b803a3309d8428256ce5ec4899/orig",
+        "sourcePage": "https://brendauto.clients.site/#photos"
+      },
+      {
+        "src": "assets/studio/body.webp",
+        "thumb": "assets/studio/body-sm.webp",
+        "caption": "Синий автомобиль, вид сверху",
+        "alt": "Синий автомобиль, вид сверху",
+        "category": "Кузов",
+        "width": 1280,
+        "height": 960,
+        "credit": "Галерея Brendauto в Яндекс Бизнесе",
+        "sourceUrl": "https://avatars.mds.yandex.net/get-altay/7981565/2a00000188190bdb051c20253d9dfe148ff1/orig",
+        "sourcePage": "https://brendauto.clients.site/#photos"
+      },
+      {
+        "src": "assets/studio/rear.webp",
+        "thumb": "assets/studio/rear-sm.webp",
+        "caption": "Задняя часть синего седана",
+        "alt": "Задняя часть синего седана",
+        "category": "Кузов",
+        "width": 1280,
+        "height": 960,
+        "credit": "Галерея Brendauto в Яндекс Бизнесе",
+        "sourceUrl": "https://avatars.mds.yandex.net/get-altay/6249106/2a000001802d9ae5421cf78a9adaf91374ee/orig",
+        "sourcePage": "https://brendauto.clients.site/#photos"
+      },
+      {
+        "src": "assets/studio/exterior.webp",
+        "thumb": "assets/studio/exterior-sm.webp",
+        "caption": "Синий автомобиль у бокса",
+        "alt": "Синий автомобиль у бокса",
+        "category": "Кузов",
+        "width": 576,
+        "height": 768,
+        "credit": "Галерея Brendauto в Яндекс Бизнесе",
+        "sourceUrl": "https://avatars.mds.yandex.net/get-altay/10700095/2a0000018a899cc8e1982db3a9f68b46eebe/orig",
+        "sourcePage": "https://brendauto.clients.site/#photos"
+      },
+      {
+        "src": "assets/studio/interior.webp",
+        "thumb": "assets/studio/interior-sm.webp",
+        "caption": "Светлый салон автомобиля",
+        "alt": "Светлый салон автомобиля",
+        "category": "Салон",
+        "width": 867,
+        "height": 867,
+        "credit": "Галерея Brendauto в Яндекс Бизнесе",
+        "sourceUrl": "https://avatars.mds.yandex.net/get-altay/6477742/2a0000017f730638ffb189663b3485dcfe5c/orig",
+        "sourcePage": "https://brendauto.clients.site/#photos"
+      },
+      {
+        "src": "assets/studio/workshop.webp",
+        "thumb": "assets/studio/workshop-sm.webp",
+        "caption": "Рабочий бокс",
+        "alt": "Рабочий бокс",
+        "category": "Студия",
+        "width": 960,
+        "height": 1280,
+        "credit": "Галерея Brendauto в Яндекс Бизнесе",
+        "sourceUrl": "https://avatars.mds.yandex.net/get-altay/6315042/2a000001802cd140174a4ce20db549020e55/orig",
+        "sourcePage": "https://brendauto.clients.site/#photos"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Отзывы о Brendauto",
+    "rating": "5,0",
+    "count": "159 оценок",
+    "reviewCount": "149 отзывов",
+    "source": "Яндекс Карты",
+    "url": "https://yandex.ru/maps/org/90759806296/reviews/",
+    "date": "20.11.2026"
+  },
+  "analytics": {},
+  "legal": {},
+  "classes": [
+    {
+      "id": "car-any",
+      "family": "car",
+      "label": "Любой автомобиль"
+    }
+  ],
+  "calc": {
+    "titleLines": [
+      "Соберите свой уход"
+    ],
+    "accentLine": -1,
+    "text": "Отметьте работы и укажите марку и модель. Черновик заявки откроется в Telegram студии.",
+    "classHint": "В опубликованном прайсе нет деления на классы. Укажите марку и модель в заявке.",
+    "lockNote": "Студия подтвердит стоимость, состав работ и время визита.",
+    "initialCards": [
+      "Защита и плёнка",
+      "Полировка и оптика"
+    ],
+    "cardOrder": [
+      "Защита и плёнка",
+      "Полировка и оптика",
+      "Салон и подготовка",
+      "Дополнительные работы"
+    ],
+    "zones": [],
+    "presets": [],
+    "diameters": [],
+    "exclusiveSets": [
+      [
+        "Антигравийная оклейка кузова",
+        "Защита передней части"
+      ]
+    ],
+    "combinations": []
+  },
+  "compare": {
+    "titleLines": [
+      "До и после"
+    ],
+    "accentLine": -1,
+    "text": "Сдвиньте линию, чтобы сравнить состояние рассеивателя до и после восстановления.",
+    "items": [
+      {
+        "id": "headlight",
+        "label": "Восстановление фары",
+        "caption": "Одна и та же фара до и после восстановления. Кадры из галереи Brendauto.",
+        "before": "assets/studio/headlight-before.webp",
+        "after": "assets/studio/headlight-after.webp",
+        "source": "https://brendauto.clients.site/#photos",
+        "sourceLinks": [
+          {
+            "href": "https://avatars.mds.yandex.net/get-altay/14021354/2a00000194d628db35907a77598bb658a824/orig",
+            "label": "Оригинал с подписями"
+          }
+        ]
+      }
+    ]
+  },
+  "programs": [],
+  "faq": {
+    "titleLines": [
+      "Частые вопросы"
+    ],
+    "accentLine": -1,
+    "text": "Что уточнить перед записью и как доехать.",
+    "items": [
+      {
+        "q": "Как узнать точную цену?",
+        "a": "Выберите работы и укажите марку и модель. Если речь об оклейке, добавьте нужные детали кузова и тип плёнки. Студия уточнит сумму после обсуждения или осмотра."
+      },
+      {
+        "q": "Можно ли восстановить и защитить фары?",
+        "a": "Да. Шлифовка с полировкой и оклейка фар полиуретаном опубликованы как отдельные услуги. По каждой указана стоимость от 5 000 ₽."
+      },
+      {
+        "q": "Оклеиваете ли вы такси?",
+        "a": "Нет. Студия прямо указывает, что не выполняет оклейку автомобилей такси."
+      },
+      {
+        "q": "Как записаться из калькулятора?",
+        "a": "Отметьте услуги, укажите автомобиль и нажмите «В Telegram». Откроется чат Brendauto с черновиком, который можно дополнить перед отправкой."
+      },
+      {
+        "q": "Как доехать и когда открыто?",
+        "a": "Студия находится в Южном Тушине: Строительный проезд, 7А, корп. 39. Работает ежедневно с 10:00 до 21:00. Маршрут ведёт к метке организации на Яндекс Картах."
+      }
+    ]
+  },
+  "footerNav": [
+    {
+      "href": "#film",
+      "label": "Процесс"
+    },
+    {
+      "href": "#calc",
+      "label": "Услуги и цены"
+    },
+    {
+      "href": "#compare",
+      "label": "До и после"
+    },
+    {
+      "href": "#works",
+      "label": "Фотографии"
+    },
+    {
+      "href": "#reviews",
+      "label": "Отзывы"
+    },
+    {
+      "href": "#faq",
+      "label": "Частые вопросы"
+    },
+    {
+      "href": "#contacts",
+      "label": "Контакты"
+    }
+  ],
+  "programHeading": {
+    "title": "Комплексы",
+    "intro": ""
+  }
+}

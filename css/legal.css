@@ -1,0 +1,45 @@
+/* LUMEN — legal pages (privacy.html, consent.html). Uses tokens from main.css. */
+body.legal{min-height:100vh;background:radial-gradient(90% 50% at 80% 0%,rgba(233,197,138,.07),transparent 60%),var(--bg);color:var(--text)}
+.lg-header{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:20px;height:var(--header-h);padding:0 var(--pad);background:rgba(5,6,8,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.lg{max-width:820px;margin:0 auto;padding:clamp(48px,9vh,96px) var(--pad) 96px}
+.lg__eyebrow{margin:0 0 18px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+.lg h1{margin:0;font-family:var(--f-display);font-weight:400;font-size:clamp(30px,4.4vw,54px);line-height:1.06;letter-spacing:-.04em}
+.lg__meta{margin:20px 0 0;font-size:14px;color:var(--muted)}
+.lg__demo{margin:28px 0 0;padding:16px 18px;border:1px solid rgba(233,197,138,.32);border-radius:14px;background:rgba(233,197,138,.06);font-size:14px;line-height:1.55;color:rgba(242,239,233,.86)}
+.lg__toc{margin:36px 0 0;padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.02)}
+.lg__toc p{margin:0 0 10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.lg__toc ol{margin:0;padding-left:20px;columns:2;column-gap:32px;font-size:14.5px;line-height:1.9}
+.lg__toc a{color:rgba(242,239,233,.86);border-bottom:1px solid transparent;transition:border-color .2s var(--ease-std),color .2s var(--ease-std)}
+.lg__toc a:hover{color:var(--accent);border-color:currentColor}
+.lg section{margin-top:52px;scroll-margin-top:calc(var(--header-h) + 20px)}
+.lg h2{margin:0 0 16px;font-family:var(--f-display);font-weight:400;font-size:clamp(19px,1.8vw,24px);line-height:1.25;letter-spacing:-.02em}
+.lg h2 span{color:var(--accent);margin-right:10px}
+.lg p,.lg li{font-size:16px;line-height:1.7;color:rgba(242,239,233,.84)}
+.lg p{margin:0 0 14px}
+.lg ul{margin:0 0 14px;padding-left:22px}
+.lg li{margin:4px 0}
+.lg li::marker{color:var(--accent)}
+.lg a.u{color:var(--accent);border-bottom:1px solid rgba(233,197,138,.4)}
+.lg a.u:hover{border-color:var(--accent)}
+.lg__card{display:grid;grid-template-columns:auto 1fr;gap:8px 22px;margin:8px 0 0;padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.02);font-size:15px}
+.lg__card dt{color:var(--muted)}
+.lg__card dd{margin:0;color:var(--text)}
+.lg__actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:18px}
+.lg__status{font-size:14px;color:var(--accent);min-height:1.5em;margin:0}
+.lg__foot{margin-top:72px;padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 28px;font-size:14px;color:var(--muted)}
+.lg__foot a{color:rgba(242,239,233,.8)}
+.lg__foot a:hover{color:var(--accent)}
+@media (max-width:820px){
+  .lg__toc ol{columns:1}
+  .lg__card{grid-template-columns:1fr;gap:2px}
+  .lg__card dd{margin-bottom:10px}
+  .lg-header .logo__desc{display:none}
+}
+@media print{
+  body.legal{background:#fff;color:#000}
+  .lg-header,.lg__toc,.lg__actions{display:none}
+  .lg p,.lg li,.lg__card dd{color:#000}
+}
+.skip{position:absolute;left:12px;top:-60px;z-index:10;padding:10px 16px;border-radius:10px;background:var(--accent);color:#111;font-weight:600;transition:top .2s var(--ease-std)}
+.skip:focus{top:12px}
+.lg code{font-size:.92em;color:var(--accent)}

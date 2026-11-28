@@ -1,0 +1,7 @@
+/* SOUND UI: live equalizer in the header. */
+
+/* audio-reactive bars: js/audio.js writes --snd-1..4 (0..1, four frequency bands) while sound is on */
+.sound.is-live[aria-pressed="true"] .sound__bars i{animation:none;height:calc(3px + 11px * var(--snd-1, .3));transition:height .09s linear}
+.sound.is-live[aria-pressed="true"] .sound__bars i:nth-child(2){height:calc(3px + 11px * var(--snd-2, .3))}
+.sound.is-live[aria-pressed="true"] .sound__bars i:nth-child(3){height:calc(3px + 11px * var(--snd-3, .3))}
+.sound.is-live[aria-pressed="true"] .sound__bars i:nth-child(4){height:calc(3px + 11px * var(--snd-4, .3))}

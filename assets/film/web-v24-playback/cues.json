@@ -1,0 +1,158 @@
+{
+  "v": 1,
+  "fps": 48,
+  "frames": 1614,
+  "chapters": {
+    "hero": [
+      0,
+      96
+    ],
+    "rewind": [
+      96,
+      116
+    ],
+    "wash": [
+      212,
+      394
+    ],
+    "interior": [
+      606,
+      240
+    ],
+    "polish": [
+      846,
+      384
+    ],
+    "protect": [
+      1230,
+      240
+    ],
+    "final": [
+      1470,
+      144
+    ]
+  },
+  "loops": [
+    {
+      "id": "room_tone",
+      "a": 0.0,
+      "b": 1612.0,
+      "fi": 16.0,
+      "fo": 24.0,
+      "db": -5
+    },
+    {
+      "id": "foam_cannon",
+      "a": 213.0,
+      "b": 401.0,
+      "fi": 6.0,
+      "fo": 8.0
+    },
+    {
+      "id": "foam_fizz",
+      "a": 240.0,
+      "b": 410.0,
+      "fi": 16.0,
+      "fo": 12.0,
+      "db": -6
+    },
+    {
+      "id": "pw_jet",
+      "a": 401.0,
+      "b": 492.0,
+      "fi": 6.0,
+      "fo": 6.0
+    },
+    {
+      "id": "water_runoff",
+      "a": 490.0,
+      "b": 540.0,
+      "fi": 8.0,
+      "fo": 22.0,
+      "db": -6
+    },
+    {
+      "id": "vacuum",
+      "a": 640.0,
+      "b": 768.0,
+      "fi": 10.0,
+      "fo": 14.0,
+      "db": -4
+    },
+    {
+      "id": "polisher_load",
+      "a": 918.0,
+      "b": 1054.0,
+      "fi": 8.0,
+      "fo": 10.0
+    }
+  ],
+  "hits": [
+    {
+      "id": "headlights_on",
+      "f": 14.0,
+      "db": -10
+    },
+    {
+      "id": "whoosh_soft",
+      "f": 96.0,
+      "db": -11
+    },
+    {
+      "id": "whoosh_soft",
+      "f": 212.0,
+      "db": -11
+    },
+    {
+      "id": "pw_trigger",
+      "f": 213.0
+    },
+    {
+      "id": "pw_trigger_off",
+      "f": 400.0
+    },
+    {
+      "id": "pw_trigger",
+      "f": 401.0
+    },
+    {
+      "id": "pw_trigger_off",
+      "f": 492.0
+    },
+    {
+      "id": "whoosh_soft",
+      "f": 606.0,
+      "db": -11
+    },
+    {
+      "id": "door_open",
+      "f": 611.0
+    },
+    {
+      "id": "door_close",
+      "f": 771.0
+    },
+    {
+      "id": "whoosh_soft",
+      "f": 846.0,
+      "db": -11
+    },
+    {
+      "id": "polisher_stop",
+      "f": 1062.0
+    },
+    {
+      "id": "whoosh_soft",
+      "f": 1470.0,
+      "db": -11
+    },
+    {
+      "id": "final_hit",
+      "f": 1473.0
+    },
+    {
+      "id": "headlights_on",
+      "f": 1502.0
+    }
+  ]
+}

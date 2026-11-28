@@ -1,0 +1,464 @@
+{
+  "v": 1,
+  "generated": "2026-11-14T10:30:58",
+  "coverage": "20/27 ★, 30/47",
+  "items": {
+    "ambient": {
+      "bus": "music",
+      "loop": true,
+      "db": -10.0,
+      "prio": 2.5,
+      "files": [
+        {
+          "src": "web/atelier-soft.mp3",
+          "dur": 64.0,
+          "pad": 0,
+          "ch": 2,
+          "kb": 500.7
+        }
+      ],
+      "stream": true
+    },
+    "ambient_b": {
+      "bus": "music",
+      "loop": true,
+      "db": -1.5,
+      "prio": 2.5,
+      "files": [
+        {
+          "src": "web/ambient_b.mp3",
+          "dur": 120.1,
+          "pad": 0.25,
+          "ch": 2,
+          "kb": 2356.4
+        }
+      ],
+      "stream": true
+    },
+    "ambient_final": {
+      "bus": "music",
+      "loop": true,
+      "db": -10.0,
+      "prio": 7.5,
+      "files": [
+        {
+          "src": "web/ambient_final.mp3",
+          "dur": 60.1007,
+          "pad": 0.25,
+          "ch": 2,
+          "kb": 1185.0
+        }
+      ],
+      "stream": true
+    },
+    "brush": {
+      "bus": "proc",
+      "loop": false,
+      "db": -14.0,
+      "prio": 4,
+      "files": [
+        {
+          "src": "web/brush.mp3",
+          "dur": 1.48,
+          "ch": 1,
+          "kb": 24.0
+        }
+      ]
+    },
+    "door_close": {
+      "bus": "proc",
+      "loop": false,
+      "db": -5,
+      "prio": 4,
+      "files": [
+        {
+          "src": "web/door_close.mp3",
+          "dur": 0.7849,
+          "ch": 1,
+          "kb": 13.1
+        }
+      ]
+    },
+    "door_open": {
+      "bus": "proc",
+      "loop": false,
+      "db": -6,
+      "prio": 4,
+      "files": [
+        {
+          "src": "web/door_open.mp3",
+          "dur": 1.76,
+          "ch": 1,
+          "kb": 28.5
+        }
+      ]
+    },
+    "film_sheet": {
+      "bus": "proc",
+      "loop": false,
+      "db": -7,
+      "prio": 6,
+      "files": [
+        {
+          "src": "web/film_sheet.mp3",
+          "dur": 1.6964,
+          "ch": 1,
+          "kb": 41.1
+        },
+        {
+          "src": "web/film_sheet_2.mp3",
+          "dur": 1.2993,
+          "ch": 1,
+          "kb": 32.1
+        }
+      ]
+    },
+    "final_hit": {
+      "bus": "trans",
+      "loop": false,
+      "db": -2,
+      "prio": 8,
+      "files": [
+        {
+          "src": "web/final_hit.mp3",
+          "dur": 4.6277,
+          "ch": 2,
+          "kb": 91.4
+        }
+      ]
+    },
+    "foam_cannon": {
+      "bus": "proc",
+      "loop": true,
+      "db": -4,
+      "prio": 3,
+      "files": [
+        {
+          "src": "web/foam_cannon.mp3",
+          "dur": 10.0,
+          "pad": 0.25,
+          "ch": 2,
+          "kb": 330.0
+        }
+      ]
+    },
+    "foam_fizz": {
+      "bus": "proc",
+      "loop": true,
+      "db": -9,
+      "prio": 3,
+      "files": [
+        {
+          "src": "web/foam_fizz.mp3",
+          "dur": 14.6,
+          "pad": 0.25,
+          "ch": 1,
+          "kb": 237.1
+        }
+      ]
+    },
+    "headlights_on": {
+      "bus": "amb",
+      "loop": false,
+      "db": -5,
+      "prio": 8,
+      "files": [
+        {
+          "src": "web/headlights_on.mp3",
+          "dur": 2.979,
+          "ch": 1,
+          "kb": 47.6
+        }
+      ]
+    },
+    "microfiber": {
+      "bus": "proc",
+      "loop": false,
+      "db": -9,
+      "prio": 6,
+      "files": [
+        {
+          "src": "web/microfiber.mp3",
+          "dur": 0.8,
+          "ch": 1,
+          "kb": 16.9
+        }
+      ]
+    },
+    "polisher_load": {
+      "bus": "proc",
+      "loop": true,
+      "db": -7.0,
+      "prio": 5,
+      "files": [
+        {
+          "src": "web/polisher_load.mp3",
+          "dur": 10.0,
+          "pad": 0.25,
+          "ch": 2,
+          "kb": 206.2
+        }
+      ]
+    },
+    "polisher_stop": {
+      "bus": "proc",
+      "loop": false,
+      "db": -9.0,
+      "prio": 5,
+      "files": [
+        {
+          "src": "web/polisher_stop.mp3",
+          "dur": 1.1,
+          "ch": 1,
+          "kb": 18.0
+        }
+      ]
+    },
+    "pw_jet": {
+      "bus": "proc",
+      "loop": true,
+      "db": -3,
+      "prio": 3,
+      "files": [
+        {
+          "src": "web/pw_jet.mp3",
+          "dur": 10.0,
+          "pad": 0.25,
+          "ch": 2,
+          "kb": 330.0
+        }
+      ]
+    },
+    "pw_trigger": {
+      "bus": "proc",
+      "loop": false,
+      "db": -8,
+      "prio": 3,
+      "files": [
+        {
+          "src": "web/pw_trigger.mp3",
+          "dur": 0.936,
+          "ch": 2,
+          "kb": 19.2
+        }
+      ]
+    },
+    "pw_trigger_off": {
+      "bus": "proc",
+      "loop": false,
+      "db": -9,
+      "prio": 3,
+      "files": [
+        {
+          "src": "web/pw_trigger_off.mp3",
+          "dur": 1.0,
+          "ch": 1,
+          "kb": 16.5
+        }
+      ]
+    },
+    "room_tone": {
+      "bus": "amb",
+      "loop": true,
+      "db": -28.0,
+      "prio": 1,
+      "files": [
+        {
+          "src": "web/room_tone-play.mp3",
+          "dur": 30.5,
+          "pad": 0.25,
+          "ch": 1,
+          "kb": 182.2
+        }
+      ]
+    },
+    "sprayer": {
+      "bus": "proc",
+      "loop": false,
+      "db": -8,
+      "prio": 6,
+      "files": [
+        {
+          "src": "web/sprayer.mp3",
+          "dur": 0.8358,
+          "ch": 1,
+          "kb": 13.9
+        },
+        {
+          "src": "web/sprayer_2.mp3",
+          "dur": 0.8491,
+          "ch": 1,
+          "kb": 14.2
+        }
+      ]
+    },
+    "squeegee": {
+      "bus": "proc",
+      "loop": false,
+      "db": -7,
+      "prio": 6,
+      "files": [
+        {
+          "src": "web/squeegee.mp3",
+          "dur": 1.1322,
+          "ch": 1,
+          "kb": 18.8
+        },
+        {
+          "src": "web/squeegee_2.mp3",
+          "dur": 1.2387,
+          "ch": 1,
+          "kb": 20.2
+        },
+        {
+          "src": "web/squeegee_3.mp3",
+          "dur": 0.95,
+          "ch": 1,
+          "kb": 15.8
+        }
+      ]
+    },
+    "ui_click": {
+      "bus": "ui",
+      "loop": false,
+      "db": -11,
+      "prio": 0,
+      "files": [
+        {
+          "src": "web/ui_click.mp3",
+          "dur": 0.419,
+          "ch": 1,
+          "kb": 7.5
+        }
+      ]
+    },
+    "ui_hover": {
+      "bus": "ui",
+      "loop": false,
+      "db": -16,
+      "prio": 0,
+      "files": [
+        {
+          "src": "web/ui_hover.mp3",
+          "dur": 0.48,
+          "ch": 2,
+          "kb": 10.3
+        }
+      ]
+    },
+    "ui_success": {
+      "bus": "ui",
+      "loop": false,
+      "db": -9,
+      "prio": 0,
+      "files": [
+        {
+          "src": "web/ui_success.mp3",
+          "dur": 1.0801,
+          "ch": 1,
+          "kb": 18.0
+        }
+      ]
+    },
+    "ui_toggle_off": {
+      "bus": "ui",
+      "loop": false,
+      "db": -10,
+      "prio": 0,
+      "files": [
+        {
+          "src": "web/ui_toggle_off.mp3",
+          "dur": 0.4002,
+          "ch": 1,
+          "kb": 7.1
+        }
+      ]
+    },
+    "ui_toggle_on": {
+      "bus": "ui",
+      "loop": false,
+      "db": -9,
+      "prio": 0,
+      "files": [
+        {
+          "src": "web/ui_toggle_on.mp3",
+          "dur": 0.4639,
+          "ch": 1,
+          "kb": 8.2
+        }
+      ]
+    },
+    "vacuum": {
+      "bus": "proc",
+      "loop": true,
+      "db": -5.0,
+      "prio": 4,
+      "files": [
+        {
+          "src": "web/vacuum.mp3",
+          "dur": 9.6,
+          "pad": 0.25,
+          "ch": 2,
+          "kb": 196.4
+        }
+      ]
+    },
+    "vacuum_off": {
+      "bus": "proc",
+      "loop": false,
+      "db": -8.0,
+      "prio": 4,
+      "files": [
+        {
+          "src": "web/vacuum_off.mp3",
+          "dur": 2.9342,
+          "ch": 1,
+          "kb": 46.9
+        }
+      ]
+    },
+    "vacuum_on": {
+      "bus": "proc",
+      "loop": false,
+      "db": -8.0,
+      "prio": 4,
+      "files": [
+        {
+          "src": "web/vacuum_on.mp3",
+          "dur": 2.48,
+          "ch": 1,
+          "kb": 39.8
+        }
+      ]
+    },
+    "water_runoff": {
+      "bus": "proc",
+      "loop": true,
+      "db": -8,
+      "prio": 3,
+      "files": [
+        {
+          "src": "web/water_runoff.mp3",
+          "dur": 14.5,
+          "pad": 0.25,
+          "ch": 1,
+          "kb": 235.1
+        }
+      ]
+    },
+    "whoosh_soft": {
+      "bus": "trans",
+      "loop": false,
+      "db": -8,
+      "prio": 1,
+      "files": [
+        {
+          "src": "web/whoosh_soft.mp3",
+          "dur": 1.6971,
+          "ch": 2,
+          "kb": 34.2
+        }
+      ]
+    }
+  }
+}
